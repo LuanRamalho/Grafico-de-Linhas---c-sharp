@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gráfico de Linhas", "Gráfico de Linhas.csproj", "{A518C535-105A-52D3-163A-F63155D15194}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A518C535-105A-52D3-163A-F63155D15194}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A518C535-105A-52D3-163A-F63155D15194}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A518C535-105A-52D3-163A-F63155D15194}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A518C535-105A-52D3-163A-F63155D15194}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88C9F399-1910-4A11-AFEF-C18195E41F35}
+	EndGlobalSection
+EndGlobal

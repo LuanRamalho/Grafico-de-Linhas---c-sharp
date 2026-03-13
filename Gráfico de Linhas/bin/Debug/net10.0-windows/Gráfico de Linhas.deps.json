@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Gráfico de Linhas/1.0.0": {
+        "runtime": {
+          "Gráfico de Linhas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Gráfico de Linhas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
